@@ -1,11 +1,11 @@
 {
-  "current_event_id": 11,
-  "current_event_name": "Gameweek 11",
-  "current_event_finished": true,
-  "current_event_data_checked": true,
+  "current_event_id": 12,
+  "current_event_name": "Gameweek 12",
+  "current_event_finished": false,
+  "current_event_data_checked": false,
   "most_recently_finished_event_id": 11,
   "most_recently_finished_event_data_checked": true,
-  "next_event_id": 12,
-  "next_event_deadline": "2026-11-27T18:30:00Z",
-  "checked_at_utc": "2026-11-27T17:55:34.313583+00:00"
+  "next_event_id": 13,
+  "next_event_deadline": "2026-12-01T18:30:00Z",
+  "checked_at_utc": "2026-11-28T16:41:37.929767+00:00"
 }
