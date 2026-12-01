@@ -724,21 +724,21 @@
 
   <div class="masthead">
     <span class="kicker">Trent Ellis &middot; Matchday Sheet</span>
-    <span class="gw">GW12</span>
+    <span class="gw">GW13</span>
   </div>
-  <h1>Dead bench keeper fixed &mdash; armband off Haaland</h1>
+  <h1>Hughes finally goes &mdash; Slater's 13-point surprise headlines GW12</h1>
   <div class="verdict-row">
     <span class="rating">7/10</span>
-    <span class="verdict-text">GW11 brought 29 points, a quiet week saved by Calvert-Lewin's 9-point haul in Leeds' 4-1 win at Chelsea. A zero-minute bench keeper and an underperforming budget midfielder were both quietly costing points &mdash; both get fixed this week at zero hit cost.</span>
+    <span class="verdict-text">GW12 brought 50 points, powered by a doubled 18 from Haaland and a shock 13-point Slater haul. The one real problem in this squad &mdash; a bench midfielder with 40 minutes all season &mdash; gets fixed this week at zero hit cost; Palmer's price-tag-vs-output gap is now the thing to watch.</span>
   </div>
 
   <div class="stat-strip">
-    <div class="stat"><div class="label">GW11 points</div><div class="value">29</div></div>
+    <div class="stat"><div class="label">GW12 points</div><div class="value">50</div></div>
     <div class="stat"><div class="label">Bank</div><div class="value">£2.1m</div></div>
-    <div class="stat"><div class="label">Free transfers</div><div class="value">2</div></div>
-    <div class="stat"><div class="label">Team value</div><div class="value">£101.6m</div></div>
+    <div class="stat"><div class="label">Free transfers</div><div class="value">3</div></div>
+    <div class="stat"><div class="label">Team value</div><div class="value">£101.5m</div></div>
     <div class="stat"><div class="label">Chips used</div><div class="value">Triple Captain (GW3)</div></div>
-    <div class="stat"><div class="label">Overall rank</div><div class="value">3,343,626</div></div>
+    <div class="stat"><div class="label">Overall rank</div><div class="value">3,272,937</div></div>
   </div>
 
   <div class="pitch">
@@ -753,19 +753,19 @@
     <div class="bench-row" id="bench-row"></div>
   </div>
 
-  <p class="tap-hint">Tap any player for the reasoning behind their verdict. Numbers on each card are GW11 points scored.</p>
+  <p class="tap-hint">Tap any player for the reasoning behind their verdict. Numbers on each card are GW12 points scored.</p>
 
   <div class="legend" id="legend"></div>
 
   <div class="transfer-panel">
     <div class="transfer-head">
-      <span class="transfer-title">Free transfers &mdash; GW12</span>
+      <span class="transfer-title">Free transfers &mdash; GW13</span>
       <span class="transfer-call make" id="transfer-call">Make it</span>
     </div>
-    <p class="transfer-body" id="transfer-body">Two clean upgrades, both inside this week's 2 free transfers and costing only about £1.0m combined from the £2.1m in the bank, at zero hit cost. Forster &rarr; Petrović fixes a real bench-GK problem: Forster has played zero minutes all season, while Petrović is Bournemouth's nailed #1, which matters this week with Raya a 50/50 shoulder doubt for the Man City trip. Slater &rarr; Rudoni is a straight point upgrade at almost the same price &mdash; Rudoni is nailed, on all three Coventry set pieces, running at 7.0 form, and just posted a 10-point haul, versus Slater's 2.3 form and low ceiling.</p>
+    <p class="transfer-body" id="transfer-body">Will Hughes has played just 40 minutes all season at Palace &mdash; a completely dead bench slot. Hughes &rarr; Willock (Newcastle) uses 1 of this week's 3 free transfers for about &pound;0.8m from the bank: Willock is a regular starter in Newcastle's midfield (9 starts, 2 goals, 2 assists this season) and gets a great fixture at home to a Man Utd side that's lost 4 of its last 5 and shipped 17 goals doing it. Two free transfers stay banked for next week &mdash; no reason to spend them elsewhere yet; Palmer's poor patch gets one more week against bottom-of-the-table Crystal Palace before any decision there.</p>
     <div class="transfer-watch" id="transfer-watch">
       <span>&#128064;</span>
-      <span>Watching: <strong>E. Le Fée</strong> (Sunderland, £5.7m) &mdash; even hotter underlying numbers than Rudoni (3.92 xG, 1.94 xA, also on all 3 set pieces). Not needed this week, but the next midfield upgrade if funds free up or Palmer's role ever needs replacing.</span>
+      <span>Watching: <strong>Harvey Barnes</strong> (Newcastle, £6.0m) &mdash; 60 points, 4 goals, 3 assists and the best form rating of any midfielder in this range. Not needed this week, but the next option if Palmer's slump continues past the Palace fixture &mdash; and &pound;3.7m cheaper than Palmer besides. (Note: Enzo Le Fée, last week's watch name, is now out with a knee injury until mid-December, so he's off the list.)</span>
     </div>
   </div>
 
@@ -795,7 +795,7 @@
     ARS: "#EF0107", MUN: "#DA291C", COV: "#6CACE4", TOT: "#132257",
     CRY: "#C4122E", MCI: "#6CABDD", CHE: "#034694", BOU: "#DA291C",
     HUL: "#F5A100", FUL: "#1E1E1E", LEE: "#1D428A",
-    BHA: "#0057B8", AVL: "#670E36"
+    BHA: "#0057B8", AVL: "#670E36", NEW: "#241F20"
   };
 
   const VERDICT = {
@@ -816,46 +816,46 @@
 
   const XI = {
     fwd: [
-      { name: "N.Jackson", club: "AVL", price: "7.3", verdict: "KEEP", tag: "C", pts: 2,
-        blurb: "The form pick in this squad right now — a 7.3 FPL form rating (comfortably the best of any attacker owned here), 6 goals already this season, and a kind trip to Ipswich (FDR 2) in GW12. The 0-0 at Sunderland didn't add to the tally last week, but the underlying process (3.56 xG, 1.13 xA) says this is a hot streak, not a blip. Handed the armband this week ahead of Haaland given the fixture gap." },
-      { name: "Calvert-Lewin", club: "LEE", price: "6.0", verdict: "KEEP", tag: "V", pts: 9,
-        blurb: "Smashed a 9-point game in Leeds' stunning 4-1 win at Chelsea — exactly what his underlying numbers (5.65 xG already) had been building towards. Leeds' nailed #1 penalty taker, with a home fixture against Coventry (FDR 2) in GW12 another good one before the schedule bites from GW13. Promoted to vice-captain on the back of this form and fixture swing." },
-      { name: "Haaland", club: "MCI", price: "15.8", verdict: "HOLD", pts: 4,
-        blurb: "Still elite on the underlying numbers — 8.09 xG and the league's highest threat score — but actual returns have cooled (2.0 form rating) and a trip to Arsenal, who've conceded just 7 goals in 11 games, is the single toughest fixture available to any City player in GW12. Dropped from the armband for the week, not the squad — still a clear long-term keep, but this is the week to let Jackson carry the risk instead." }
+      { name: "Haaland", club: "MCI", price: "15.7", verdict: "KEEP", tag: "C", pts: 18,
+        blurb: "Still the clear #1 captain in FPL — 10 goals and an outrageous 8.46 expected goals already this season. Doubled up for 18 points in GW12 alone, and a home fixture against Leeds in GW13 is fair by this squad's standards. City's own dip in form doesn't change the calculus: Haaland remains the highest-floor, highest-ceiling asset here by a distance." },
+      { name: "N.Jackson", club: "AVL", price: "7.3", verdict: "KEEP", tag: "V", pts: 2,
+        blurb: "Villa's first-choice striker and in excellent form — 6 goals from 11 starts and elite underlying numbers (3.87 xG) at a mid-table price. Villa are unbeaten in their last five (WDDDD) and host Everton in GW13, a fixture with goals at both ends in play. Comfortable keeping the armband here as vice-captain." },
+      { name: "Calvert-Lewin", club: "LEE", price: "6.1", verdict: "KEEP", pts: 7,
+        blurb: "In the form of his career at Leeds — 5 goals, a 7-point haul in GW12, and virtually every minute available (1029 of a possible 1080). The away trip to Man City in GW13 is brutal on paper (toughest fixture in this squad this week), but the underlying numbers (6.14 xG) and iron-clad role mean this is a one-week fixture wrinkle, not a reason to move him on." }
     ],
     mid: [
-      { name: "Rudoni", club: "COV", price: "5.0", verdict: "KEEP", pts: 10,
-        blurb: "Brought in for Slater: a genuine upgrade at almost the same price. Rudoni is Coventry's main man on corners, free-kicks AND penalties, just posted a 10-point haul in the 3-2 win over Crystal Palace, and is running at a 7.0 form rating — miles ahead of Slater's 2.3. Only 1.8% owned, so this is a real differential on top of being the better player. GW12 at Leeds is a step up, but the role and set-piece access make this an easy swap." },
-      { name: "Groß", club: "BHA", price: "6.3", verdict: "KEEP", pts: 4,
-        blurb: "Brighton's most important attacking midfielder — 4 goals, 6 assists, and all three set pieces (corners, free-kicks and penalties). Personal returns were quiet in the 0-2 loss at Hull, but the underlying numbers (3.07 xG, 2.62 xA) say that's a one-off dip, not a trend. One of the strongest holds in the squad." },
-      { name: "Palmer", club: "CHE", price: "9.8", verdict: "KEEP", pts: 2,
-        blurb: "Chelsea's main outlet and penalty taker, with 3 goals and 4 assists on the board, but the defense is leaking goals fast (20 conceded in 11 games) which caps the week-to-week ceiling. A better run arrives in GW12-13 (Forest away, Palace home, both FDR 2) before a tough City away in GW15. Keep — still the squad's best source of differential returns in midfield." },
-      { name: "Cherki", club: "MCI", price: "7.8", verdict: "HOLD", pts: 1,
-        blurb: "5 goals and 2 assists from City's right side, sharing in the corner/free-kick/penalty duties and producing strong underlying numbers (1.97 xG, 1.87 xA). The trip to Arsenal in GW12 is the toughest fixture on the board for any City player, and the run doesn't ease much until Hull at home in GW16. Hold through the rough patch rather than panic-sell — the role and underlying threat haven't gone anywhere." }
+      { name: "Groß", club: "BHA", price: "6.4", verdict: "KEEP", pts: 2,
+        blurb: "Brighton's most productive midfielder this season — 4 goals, 6 assists, and elite underlying creativity (2.81 xA). The GW13 fixture at home to a red-hot Bournemouth side (won 5 of their last 5) is the toughest test on the calendar for this squad's Brighton pair, but a player producing at this level all season earns the benefit of the doubt through one hard matchup." },
+      { name: "Palmer", club: "CHE", price: "9.7", verdict: "HOLD", pts: 2,
+        blurb: "The output (51 points, 3 goals, 4 assists) hasn't matched the 9.7m price tag this season, and Chelsea have lost their last 5 while conceding 23 goals in 12 league games — there's no hiding from that. The saving grace is the fixture: Crystal Palace at home in GW13, and Palace are even worse off (also lost 5 straight). One more quiet week against the bottom of the table would be the point to seriously reconsider; for now the fixture and his individual talent earn one more chance." },
+      { name: "Slater", club: "HUL", price: "4.5", verdict: "KEEP", pts: 13,
+        blurb: "A huge 13-point haul in GW12 (a goal plus two assists worth of production) from a position nobody expected it. Hull's form has picked up (DDLWW) and he's nailed for his minutes, but the season-long underlying numbers (0.55 xG, 1.00 xA) say this is more of a spike than a new level — enjoy it, but don't bank on it weekly. Keep as a cheap enabler; home to Nottingham Forest in GW13 is a fair fixture to test whether it's sustainable." }
     ],
     def: [
-      { name: "De Cuyper", club: "BHA", price: "5.5", verdict: "KEEP", pts: 1,
-        blurb: "Brighton's most productive defender by a distance — 2 goals, 4 assists and 7 clean sheets already, 2nd in the corner-taking order for extra set-piece upside on top of a nailed, attacking full-back role. Brighton's run gets tougher before loosening from GW14. Clear keep." },
+      { name: "De Cuyper", club: "BHA", price: "5.6", verdict: "KEEP", pts: 2,
+        blurb: "The standout defensive asset in this entire squad — 78 points, 2 goals, 4 assists and 7 clean sheets at just 5.6m, with set-piece involvement on top. Brighton host a Bournemouth side that's won five straight in GW13, genuinely the toughest fixture on the board for this squad, but a player producing at this level all season has earned the right to play through one hard week rather than be sold into it." },
       { name: "Gabriel", club: "ARS", price: "8.1", verdict: "KEEP", pts: 1,
-        blurb: "Still part of the league's best defense — 7 clean sheets, only 7 conceded in 11 games — and adds attacking returns on top (1 goal, 5 bonus points banked). Didn't add to the tally in the 2-2 at Newcastle, and Man City away in GW12 is about as tough as fixtures get, but it's a short rough patch before Arsenal's schedule eases from GW15. Keep." },
-      { name: "Calafiori", club: "ARS", price: "5.9", verdict: "KEEP", pts: 1,
-        blurb: "The most attack-minded of the Arsenal back three — a goal, 2 assists, and strong underlying creative numbers (1.04 xA) from left-back. A quiet 1-pointer at Newcastle, and Man City away is a daunting next test, but the underlying process remains excellent. Keep." }
+        blurb: "Still part of the league's best defense — 7 clean sheets, only 9 conceded in 12 games — and adds attacking returns on top (1 goal, strong bps). Arsenal away at Brentford in GW13 is a step up in difficulty, but this remains one of the strongest defensive holds in the game." },
+      { name: "Calafiori", club: "ARS", price: "5.9", verdict: "KEEP", pts: 0,
+        blurb: "The most attack-minded of the Arsenal back line — a goal, 2 assists, and strong underlying creative numbers (1.05 xA) from left-back. Blanked in GW12 and Brentford away is a daunting next test, but the underlying process remains excellent. Keep." },
+      { name: "Thomas", club: "COV", price: "4.0", verdict: "HOLD", pts: 1,
+        blurb: "A pure budget enabler — only 2 clean sheets from 10 starts, and Coventry have conceded 18 goals in those games, so there's little ceiling here beyond occasional defensive-contribution points. The GW13 fixture at home to newly-promoted Ipswich is about as kind as it gets, which is the main reason to keep rather than search for an upgrade this week." }
     ],
     gk: [
-      { name: "Raya", club: "ARS", price: "6.3", verdict: "KEEP", pts: 1, fitness: "doubtful",
-        blurb: "Picked up a shoulder knock in the 2-2 draw at Newcastle and sat out the Dortmund Champions League tie while Kepa deputised; Arteta says it shouldn't need surgery but hasn't confirmed a return, leaving him a 50/50 for the trip to Man City. Still the clear #1 when fit, behind a defense that's kept 7 clean sheets in 11 games. Start him if named — and this week's bench swap (Petrović in for Forster) finally gives real cover if he isn't." }
+      { name: "Raya", club: "ARS", price: "6.2", verdict: "KEEP", pts: 2,
+        blurb: "Still the clear #1 behind one of the league's best defenses — 7 clean sheets in 12 games and no fitness concerns on the books this week. Nothing here needs fixing." }
     ]
   };
 
   const BENCH = [
-    { name: "Petrović", club: "BOU", pos: "GK", verdict: "KEEP", note: "Nailed cover, new in", pts: 6,
-      blurb: "Replaces Forster, who has played zero minutes across all 11 gameweeks this season — effectively worthless as bench cover. Petrović is Bournemouth's actual nailed #1 (990/990 minutes, 6 points in GW11), so this finally gives Raya's 50% shoulder doubt real insurance for GW12 instead of a guaranteed blank if the autosub triggers." },
-    { name: "Thomas", club: "COV", pos: "DEF", verdict: "KEEP", note: "Nailed, safe cover", pts: 0,
-      blurb: "Nailed again for Coventry and racks up defensive-contribution points reliably, but sat on the bench for the 3-2 win over Crystal Palace so none of his 3 raw points counted. Solid, cheap bench cover — nothing to fix here." },
+    { name: "Forster", club: "BOU", pos: "GK", verdict: "KEEP", note: "Zero minutes all season", pts: 0,
+      blurb: "Still hasn't played a single minute all season as Bournemouth's backup — pure insurance that's never actually needed, since Raya has no fitness concerns this week. No better use for this bench slot at the price, so it stays as parked cover." },
     { name: "van Ewijk", club: "COV", pos: "DEF", verdict: "KEEP", note: "Nailed, safe cover", pts: 0,
-      blurb: "Another nailed Coventry defender providing cheap, reliable bench cover. Picked up 1 raw point in the win over Palace that didn't count on the bench. No changes needed." },
-    { name: "Hughes", club: "CRY", pos: "MID", verdict: "HOLD", note: "Barely featuring", pts: 0,
-      blurb: "Still barely featuring for Palace — essentially unused again. There's no cheap, nailed midfielder at this price point to swap in right now, so this stays as parked budget rather than an expected contributor. Moved to the bottom of the bench order since he's the least likely of the four to be useful in an autosub." }
+      blurb: "Nailed for Coventry's back line with a nice fixture at home to Ipswich in GW13, but offers almost nothing attacking (0.01 xG, 0.60 xA all season) — exactly what you want from a bench defender: cheap and reliable, nothing more." },
+    { name: "Cherki", club: "MCI", pos: "MID", verdict: "HOLD", note: "Explosive but rotation risk", pts: 0,
+      blurb: "Explosive when selected — 5 goals and 2 assists from just 582 minutes — but City's rotation has kept him in and out of the XI all season (only 7 starts in 12 games), which is exactly why he's on the bench rather than in the XI ahead of the more consistent Groß and Palmer. Worth a weekly check on City's team news; if he starts regularly this becomes a genuine upgrade option." },
+    { name: "Willock", club: "NEW", pos: "MID", verdict: "KEEP", note: "New in for Hughes",
+      blurb: "Brought in for Will Hughes, who'd managed just 40 minutes all season at Palace and offered nothing — the easiest transfer decision in the squad. Willock is a regular starter in Newcastle's midfield (9 starts, 2 goals, 2 assists) and gets a great fixture at home to a Man Utd side that's lost 4 of its last 5 and conceded 17 goals doing it. No GW12 points shown since he wasn't part of the squad that week." }
   ];
 
   let uid = 0;
@@ -951,7 +951,7 @@
     verdictPill.textContent = v.label;
     verdictPill.style.setProperty("--v-color", v.color);
     document.getElementById("modal-blurb").textContent = p.blurb || "No detail available for this player yet.";
-    document.getElementById("modal-pts").textContent = typeof p.pts === "number" ? p.pts + " pts (GW11)" : "";
+    document.getElementById("modal-pts").textContent = typeof p.pts === "number" ? p.pts + " pts (GW12)" : "";
 
     const fitnessPill = document.getElementById("modal-fitness-pill");
     const fit = p.fitness ? FITNESS[p.fitness] : null;
