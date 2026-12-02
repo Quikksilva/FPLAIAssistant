@@ -1,13 +1,23 @@
 id,web_name,team_short,old_price,new_price,change
-596,Ruggeri,AVL,4.4,4.3,-0.1
-212,Hughes,CRY,4.3,4.2,-0.1
-649,Maitland-Niles,EVE,4.5,4.4,-0.1
-580,Charles,FUL,5.0,4.9,-0.1
-259,Diop,IPS,3.9,3.8,-0.1
-377,Munoz,LIV,6.5,6.4,-0.1
-399,Cherki,MCI,7.8,7.7,-0.1
-427,Mbeumo,MUN,7.8,7.7,-0.1
-439,Šeško,MUN,6.9,6.8,-0.1
-551,N.Angulo,SUN,5.0,4.9,-0.1
-79,Evanilson,BOU,6.6,6.7,0.1
-112,Van Hecke,TOT,5.2,5.3,0.1
+8,Calafiori,ARS,5.9,5.8,-0.1
+90,Hickey,BRE,4.5,4.4,-0.1
+138,Kostoulas,BHA,5.7,5.6,-0.1
+605,Yalcouyé,BHA,4.4,4.3,-0.1
+40,Rogers,CHE,8.3,8.2,-0.1
+152,Palestra,CHE,5.3,5.2,-0.1
+204,Mitchell,CRY,4.4,4.3,-0.1
+263,Kevin,FUL,5.2,5.1,-0.1
+302,Button,IPS,4.0,3.9,-0.1
+303,Kipré,IPS,3.9,3.8,-0.1
+321,Walle Egeli,IPS,4.4,4.3,-0.1
+428,Cunha,MUN,7.8,7.7,-0.1
+593,Dedić,NEW,4.4,4.3,-0.1
+493,Kalimuendo,NFO,5.4,5.3,-0.1
+578,Mudryk,TOT,5.3,5.2,-0.1
+68,Tavernier,BOU,6.8,6.9,0.1
+295,McBurnie,HUL,5.5,5.6,0.1
+362,Jacquet,LIV,5.1,5.2,0.1
+366,Wirtz,LIV,7.6,7.7,0.1
+379,Isak,LIV,9.4,9.5,0.1
+453,Barnes,NEW,6.0,6.1,0.1
+480,Gibbs-White,NFO,7.8,7.9,0.1
