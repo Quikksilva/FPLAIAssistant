@@ -149,7 +149,7 @@ event,kickoff_time,finished,team_h,team_a,team_h_score,team_a_score,team_h_diffi
 15,2026-12-13T16:30:00Z,True,COV,AVL,0,6,3,2
 15,2026-12-13T19:00:00Z,True,CRY,MUN,2,1,2,2
 15,2026-12-14T20:00:00Z,True,HUL,TOT,2,0,3,3
-16,2026-12-19T12:30:00Z,False,BRE,NEW,,,3,4
+16,2026-12-19T12:30:00Z,False,BRE,NEW,1,4,3,4
 16,2026-12-19T15:00:00Z,False,BOU,COV,,,2,3
 16,2026-12-19T15:00:00Z,False,LEE,FUL,,,2,4
 16,2026-12-19T15:00:00Z,False,MCI,HUL,,,3,5
