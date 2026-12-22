@@ -1,21 +1,21 @@
 id,name,short_name,strength_overall,strength_attack_home,strength_attack_away,strength_defence_home,strength_defence_away,recent_form,recent_played,recent_wins,recent_draws,recent_losses,recent_goals_for,recent_goals_against,recent_clean_sheets
-1,Arsenal,ARS,,0,0,0,0,DDDDW,5,1,4,0,10,7,0
-2,Aston Villa,AVL,,0,0,0,0,DDWDW,5,2,3,0,13,6,2
-3,Bournemouth,BOU,,0,0,0,0,WWDLL,5,2,1,2,5,7,2
-4,Brentford,BRE,,0,0,0,0,WWDDW,5,3,2,0,12,2,3
-5,Brighton,BHA,,0,0,0,0,LLDDW,5,1,2,2,2,4,2
-6,Chelsea,CHE,,0,0,0,0,LLWWD,5,2,1,2,11,11,1
-7,Coventry City,COV,,0,0,0,0,WLWLL,5,2,0,3,6,14,1
-8,Crystal Palace,CRY,,0,0,0,0,LLLDW,5,1,1,3,10,12,0
-9,Everton,EVE,,0,0,0,0,LDLDL,5,0,2,3,5,11,0
-10,Fulham,FUL,,0,0,0,0,DLDDL,5,0,3,2,5,8,0
-11,Hull City,HUL,,0,0,0,0,WWDWW,5,4,1,0,10,3,3
-12,Ipswich Town,IPS,,0,0,0,0,LDLLL,5,0,1,4,3,11,0
-13,Leeds,LEE,,0,0,0,0,WWLWD,5,3,1,1,9,4,2
-14,Liverpool,LIV,,0,0,0,0,WDWLD,5,2,2,1,7,5,2
-15,Man City,MCI,,0,0,0,0,DDWDD,5,1,4,0,9,7,1
-16,Man Utd,MUN,,0,0,0,0,LLLWL,5,1,0,4,5,13,0
-17,Newcastle,NEW,,0,0,0,0,DWWLW,5,3,1,1,8,4,2
-18,Nott'm Forest,NFO,,0,0,0,0,LWDDD,5,1,3,1,6,7,1
-19,Spurs,TOT,,0,0,0,0,WWDDL,5,2,2,1,6,4,2
-20,Sunderland,SUN,,0,0,0,0,DLLWD,5,1,2,2,4,6,2
+1,Arsenal,ARS,,0,0,0,0,DDDWW,5,2,3,0,11,7,0
+2,Aston Villa,AVL,,0,0,0,0,DWDWW,5,3,2,0,15,6,2
+3,Bournemouth,BOU,,0,0,0,0,WDLLD,5,1,2,2,4,8,1
+4,Brentford,BRE,,0,0,0,0,WDDWL,5,2,2,1,9,6,2
+5,Brighton,BHA,,0,0,0,0,LDDWW,5,2,2,1,6,2,3
+6,Chelsea,CHE,,0,0,0,0,LWWDL,5,2,1,2,10,9,1
+7,Coventry City,COV,,0,0,0,0,LWLLD,5,1,1,3,4,13,1
+8,Crystal Palace,CRY,,0,0,0,0,LLDWD,5,1,2,2,10,11,0
+9,Everton,EVE,,0,0,0,0,DLDLL,5,0,2,3,6,9,0
+10,Fulham,FUL,,0,0,0,0,LDDLL,5,0,2,3,4,10,0
+11,Hull City,HUL,,0,0,0,0,WDWWL,5,3,1,1,9,5,2
+12,Ipswich Town,IPS,,0,0,0,0,DLLLL,5,0,1,4,3,13,0
+13,Leeds,LEE,,0,0,0,0,WLWDW,5,3,1,1,8,3,3
+14,Liverpool,LIV,,0,0,0,0,DWLDW,5,2,2,1,5,6,1
+15,Man City,MCI,,0,0,0,0,DWDDW,5,2,3,0,10,7,1
+16,Man Utd,MUN,,0,0,0,0,LLWLL,5,1,0,4,7,12,0
+17,Newcastle,NEW,,0,0,0,0,WWLWW,5,4,0,1,10,3,2
+18,Nott'm Forest,NFO,,0,0,0,0,WDDDW,5,2,3,0,8,6,1
+19,Spurs,TOT,,0,0,0,0,WDDLL,5,1,2,2,5,6,1
+20,Sunderland,SUN,,0,0,0,0,LLWDD,5,1,2,2,6,8,1
