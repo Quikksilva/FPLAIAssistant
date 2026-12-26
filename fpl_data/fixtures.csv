@@ -159,7 +159,7 @@ event,kickoff_time,finished,team_h,team_a,team_h_score,team_a_score,team_h_diffi
 16,2026-12-20T14:00:00Z,True,SUN,CRY,2,2,2,3
 16,2026-12-20T16:30:00Z,True,ARS,MUN,3,2,2,5
 16,2026-12-21T20:00:00Z,True,CHE,AVL,0,2,3,4
-17,2026-12-26T12:30:00Z,False,AVL,LEE,,,3,3
+17,2026-12-26T12:30:00Z,False,AVL,LEE,2,0,3,3
 17,2026-12-26T15:00:00Z,False,EVE,SUN,,,2,3
 17,2026-12-26T15:00:00Z,False,FUL,BHA,,,4,2
 17,2026-12-26T15:00:00Z,False,IPS,BRE,,,3,2
