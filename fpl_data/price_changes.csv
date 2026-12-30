@@ -1,10 +1,24 @@
 id,web_name,team_short,old_price,new_price,change
-606,Rowe,AVL,4.0,3.9,-0.1
-212,Hughes,CRY,4.2,4.1,-0.1
-242,George,EVE,5.5,5.4,-0.1
-569,Gonzalo,FUL,5.6,5.5,-0.1
-313,Clarke,IPS,5.2,5.1,-0.1
-327,Bijol,LEE,4.9,4.8,-0.1
-535,Alderete,SUN,4.8,4.7,-0.1
-6,Saliba,ARS,5.9,6.0,0.1
-88,Kayode,BRE,4.5,4.6,0.1
+79,Evanilson,BOU,6.6,6.5,-0.1
+134,Oriola,BHA,4.3,4.2,-0.1
+644,Timber,CRY,4.9,4.8,-0.1
+226,Pickford,EVE,5.5,5.4,-0.1
+249,Barry,EVE,5.7,5.6,-0.1
+258,Castagne,FUL,4.5,4.4,-0.1
+268,King,FUL,5.1,5.0,-0.1
+650,Affengruber,FUL,4.3,4.2,-0.1
+316,Emersonn,IPS,5.3,5.2,-0.1
+321,Walle Egeli,IPS,4.3,4.2,-0.1
+603,Lienou,LEE,4.0,3.9,-0.1
+366,Wirtz,LIV,8.1,8.0,-0.1
+447,Botman,NEW,5.0,4.9,-0.1
+15,Ødegaard,ARS,6.8,6.9,0.1
+26,Havertz,ARS,7.5,7.6,0.1
+106,Thiago,BRE,7.9,8.0,0.1
+115,De Cuyper,BHA,5.8,5.9,0.1
+504,Vuskovic,BHA,5.6,5.7,0.1
+572,Tzolakis,HUL,4.7,4.8,0.1
+346,Calvert-Lewin,LEE,6.5,6.6,0.1
+426,B.Fernandes,MUN,11.7,11.8,0.1
+429,Rashford,MUN,6.8,6.9,0.1
+449,Hall,NEW,5.2,5.3,0.1
