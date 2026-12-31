@@ -1,11 +1,11 @@
 {
   "current_event_id": 18,
   "current_event_name": "Gameweek 18",
-  "current_event_finished": false,
-  "current_event_data_checked": false,
-  "most_recently_finished_event_id": 17,
+  "current_event_finished": true,
+  "current_event_data_checked": true,
+  "most_recently_finished_event_id": 18,
   "most_recently_finished_event_data_checked": true,
   "next_event_id": 19,
   "next_event_deadline": "2027-01-01T18:30:00Z",
-  "checked_at_utc": "2026-12-30T15:59:57.332098+00:00"
+  "checked_at_utc": "2026-12-31T16:04:25.957519+00:00"
 }
